@@ -1,0 +1,6 @@
+[package]
+name = "ch2_thread_shared_memory"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
